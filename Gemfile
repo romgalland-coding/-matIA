@@ -25,7 +25,7 @@ gem "sassc-rails"
 gem "devise"
 gem "redcarpet"
 gem 'httparty'
-gem "ruby_llm", "~> 1.15"
+gem "ruby_llm", "~> 1.16"
 
 group :development, :test do
   gem "dotenv-rails"
